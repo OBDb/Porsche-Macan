@@ -526,12 +526,7 @@ supported_commands_by_ecu:
   - 0142:VPWR
   - 0146:AAT
   - 0149:APP_D
-  - DB33.0104:LOAD_PCT
-  - DB33.0105:ECT
-  - DB33.010C:RPM
   - DB33.010D:VSS
-  - DB33.0142:VPWR
-  - DB33.0146:AAT
 unsupported_commands_by_ecu:
   "70E":
   - 70E.778.221945
@@ -1426,9 +1421,6 @@ unsupported_commands_by_ecu:
   - 7E5.7ED.225200
   - 7E5.7ED.2280EC
   - 7E5.7ED.22F45B
-  "DA04":
-  - DA04.000004.0104
-  - DA04.000004.0105
   "FC00":
   - FC00.22028C
   - FC00.FE0076.220335
